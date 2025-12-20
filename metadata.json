@@ -1,0 +1,5 @@
+{
+  "name": "Excel to Professional PDF Report Generator",
+  "description": "A specialized tool to upload Arabic Excel evaluation reports and convert them into beautifully formatted landscape PDF documents with repeated headers and split horizontal pages.",
+  "requestFramePermissions": []
+}
